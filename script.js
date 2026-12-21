@@ -486,6 +486,31 @@ function renderQuestion(item, stepIndex) {
   }
 }
 
+function playSuccessChime() {
+  try {
+    const AudioContext = window.AudioContext || window.webkitAudioContext;
+    if (!AudioContext) return;
+    const audioContext = new AudioContext();
+    const gain = audioContext.createGain();
+    const startTime = audioContext.currentTime;
+    gain.gain.setValueAtTime(0.0001, startTime);
+    gain.gain.exponentialRampToValueAtTime(0.14, startTime + 0.03);
+    gain.gain.exponentialRampToValueAtTime(0.0001, startTime + 0.65);
+    gain.connect(audioContext.destination);
+    [523.25, 659.25, 783.99].forEach((frequency, index) => {
+      const oscillator = audioContext.createOscillator();
+      oscillator.type = "sine";
+      oscillator.frequency.value = frequency;
+      oscillator.connect(gain);
+      oscillator.start(startTime + index * 0.08);
+      oscillator.stop(startTime + 0.55 + index * 0.08);
+    });
+    window.setTimeout(() => audioContext.close(), 800);
+  } catch (error) {
+    // Audio is a nice extra; the lesson still completes if sound is unavailable.
+  }
+}
+
 function selectAnswer(index) {
   const item = currentStep < 3 ? currentSubject.steps[currentStep] : currentSubject.activity;
   const correct = index === item.answer;
@@ -493,6 +518,7 @@ function selectAnswer(index) {
   if (correct && currentStep === 3) {
     const completed = readCompleted();
     if (!completed.includes(currentSubject.id)) writeCompleted([...completed, currentSubject.id]);
+    playSuccessChime();
   }
   renderLesson();
 }
