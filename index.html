@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Orbit School helps kids discover how school subjects power space exploration." />
+    <title>Orbit School | Learn like a space explorer</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="topbar">
+        <a class="brand" href="#home" aria-label="Orbit School home">
+          <span class="brand-mark" aria-hidden="true">O</span>
+          <span>Orbit School</span>
+        </a>
+        <div class="topbar-actions">
+          <span class="progress-pill" id="overall-progress">0 of 6 missions</span>
+          <button class="text-button" id="reset-progress" type="button">Reset progress</button>
+        </div>
+      </header>
+
+      <main id="app" tabindex="-1">
+        <section class="home-view" id="home-view" aria-labelledby="hero-title">
+          <div class="hero">
+            <div class="hero-copy">
+              <p class="eyebrow"><span class="status-dot"></span> Your next mission starts here</p>
+              <h1 id="hero-title">Learn like a space <span>explorer.</span></h1>
+              <p class="hero-lede">School subjects are not just for homework. They are the tools astronauts use to plan, build, communicate, and discover.</p>
+              <div class="hero-actions">
+                <a class="primary-button" href="#subjects">Choose a mission <span aria-hidden="true">→</span></a>
+                <a class="secondary-button" href="#how-it-works">How it works</a>
+              </div>
+              <div class="hero-note"><span class="hero-note-dot" aria-hidden="true"></span> Six short missions about space</div>
+            </div>
+            <div class="orbit-visual" aria-label="A stylized orbit with six subject satellites" role="img">
+              <div class="orbit-ring orbit-ring-one"></div>
+              <div class="orbit-ring orbit-ring-two"></div>
+              <div class="orbit-planet"><span aria-hidden="true">GO</span><small>READY?</small></div>
+              <span class="satellite satellite-a" aria-hidden="true">M</span>
+              <span class="satellite satellite-b" aria-hidden="true">W</span>
+              <span class="satellite satellite-c" aria-hidden="true">T</span>
+              <span class="satellite satellite-d" aria-hidden="true">A</span>
+              <span class="satellite satellite-e" aria-hidden="true">G</span>
+              <span class="satellite satellite-f" aria-hidden="true">S</span>
+            </div>
+          </div>
+
+          <section class="section-block" id="subjects" aria-labelledby="subjects-title">
+            <div class="section-heading">
+              <div>
+                <p class="eyebrow">Pick your flight path</p>
+                <h2 id="subjects-title">Six subjects. Six ways to reach space.</h2>
+              </div>
+              <p class="section-description">Each mission takes just a few minutes and ends with a challenge you can try.</p>
+            </div>
+            <div class="subject-grid" id="subject-grid"></div>
+          </section>
+
+          <section class="loop-section" id="how-it-works" aria-labelledby="loop-title">
+            <div class="loop-copy">
+              <p class="eyebrow">The mission loop</p>
+              <h2 id="loop-title">Learn it. Use it. Remember it.</h2>
+              <p>Every subject is split into small moves so your brain always knows what to do next.</p>
+            </div>
+            <div class="loop-steps" aria-label="The lesson sequence">
+              <div class="loop-step"><span>01</span><strong>Learn</strong><small>Meet one big idea.</small></div>
+              <div class="loop-arrow" aria-hidden="true">&gt;</div>
+              <div class="loop-step"><span>02</span><strong>Apply</strong><small>Use it in space.</small></div>
+              <div class="loop-arrow" aria-hidden="true">&gt;</div>
+              <div class="loop-step"><span>03</span><strong>Review</strong><small>Check your thinking.</small></div>
+              <div class="loop-arrow" aria-hidden="true">&gt;</div>
+              <div class="loop-step loop-step-highlight"><span>04</span><strong>Mission</strong><small>Take on the challenge.</small></div>
+            </div>
+          </section>
+        </section>
+
+        <section class="lesson-view" id="lesson-view" hidden aria-labelledby="lesson-title">
+          <div class="lesson-topbar">
+            <button class="back-button" id="back-home" type="button"><span aria-hidden="true">&lt;</span> All missions</button>
+            <div class="mission-count" id="mission-count">Mission 1 of 6</div>
+          </div>
+
+          <div class="lesson-header">
+            <div class="lesson-title-wrap">
+              <div class="lesson-icon" id="lesson-icon" aria-hidden="true">∑</div>
+              <div>
+                <p class="eyebrow" id="lesson-kicker">MISSION 01 · MATH</p>
+                <h1 id="lesson-title">Math</h1>
+                <p id="lesson-intro">The language that helps a rocket find its way.</p>
+              </div>
+            </div>
+            <div class="lesson-progress-wrap">
+              <div class="lesson-progress-label"><span id="lesson-progress-text">Step 1 of 4</span><span id="lesson-progress-percent">25%</span></div>
+              <div class="progress-track"><span id="lesson-progress-bar"></span></div>
+            </div>
+          </div>
+
+          <div class="lesson-layout">
+            <aside class="step-sidebar" aria-label="Lesson steps">
+              <p class="sidebar-label">Your flight plan</p>
+              <nav class="step-nav" id="step-nav"></nav>
+              <div class="space-note"><span aria-hidden="true">TIP</span><p><strong>Explorer tip</strong><br />There is no rush. Try the idea, then move when you feel ready.</p></div>
+            </aside>
+
+            <article class="lesson-card" id="lesson-card">
+              <div class="lesson-card-meta"><span class="step-badge" id="step-badge">01 · LEARN</span><span class="time-estimate">About 2 min</span></div>
+              <div id="step-content"></div>
+              <div class="feedback" id="feedback" aria-live="polite"></div>
+              <div class="step-actions" id="step-actions"></div>
+            </article>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <span>Orbit School</span><span>Made for curious minds</span><span>Keep looking up</span>
+      </footer>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
