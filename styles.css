@@ -172,6 +172,9 @@ h1, h2, h3 { letter-spacing: -0.04em; }
 .step-content .step-lede { max-width: 650px; margin-bottom: 27px; color: var(--muted-strong); font-size: 16px; line-height: 1.65; }
 .idea-line { display: flex; align-items: center; gap: 9px; width: fit-content; margin-bottom: 20px; color: var(--muted-strong); font-size: 12px; font-weight: 750; }
 .idea-line span { border: 1px solid color-mix(in srgb, var(--subject-color, var(--aqua)) 38%, transparent); border-radius: 999px; padding: 5px 8px; color: var(--subject-color, var(--aqua)); font-size: 9px; font-weight: 900; letter-spacing: 0.1em; }
+.fact-line { display: flex; align-items: start; gap: 10px; max-width: 630px; margin: 0 0 24px; border-left: 3px solid var(--subject-color, var(--aqua)); border-radius: 0 10px 10px 0; padding: 10px 13px; background: rgba(255,255,255,0.035); }
+.fact-line span { flex: 0 0 auto; color: var(--subject-color, var(--aqua)); font-size: 9px; font-weight: 900; letter-spacing: 0.1em; }
+.fact-line p { margin: 0; color: var(--muted-strong); font-size: 12px; line-height: 1.5; }
 .concept-callout { display: flex; gap: 15px; align-items: start; max-width: 630px; margin: 0 0 31px; border: 1px solid color-mix(in srgb, var(--subject-color, var(--aqua)) 30%, transparent); border-radius: 15px; padding: 16px; background: color-mix(in srgb, var(--subject-color, var(--aqua)) 8%, transparent); }
 .concept-callout-icon { color: var(--subject-color, var(--aqua)); font-size: 18px; }
 .concept-callout p { margin: 0; color: var(--muted-strong); font-size: 13px; line-height: 1.5; }

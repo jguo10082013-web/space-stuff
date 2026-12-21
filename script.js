@@ -16,12 +16,13 @@ const subjects = [
         title: "A rocket needs a route, not a guess.",
         idea: "Numbers help a rocket find a path.",
         body: "Math helps a rocket find its path.",
-        callout: "Astronauts and engineers use numbers to plan each step."
+        callout: "Teams use math to plan launch paths, fuel, and speed."
       },
       {
         type: "apply",
         title: "Pick the best launch plan.",
         idea: "Distance and time can tell us speed.",
+        fact: "Mission teams use distance and time to find speed.",
         body: "A space pod must fly 100 km to a station. Which plan is easiest to check?",
         choices: ["Go far and fast.", "Fly 100 km in 20 minutes.", "Go soon and see what happens."],
         answer: 1,
@@ -31,6 +32,7 @@ const subjects = [
         type: "review",
         title: "Quick check: speed in space.",
         idea: "Speed tells how far something goes each minute.",
+        fact: "A rocket's speed helps a team plan its path.",
         body: "A rocket flies 120 km in 3 minutes. How fast does it go each minute?",
         choices: ["40 km each minute", "123 km each minute", "360 km each minute"],
         answer: 0,
@@ -40,6 +42,7 @@ const subjects = [
     activity: {
       title: "Mission challenge: fuel math",
       idea: "Use division to plan a trip.",
+      fact: "Rovers track power so they do not get stuck far from a charger.",
       body: "Your rover has 12 power bars. One trip to a crater uses 3 bars. How many trips can it make?",
       choices: ["3 trips", "4 trips", "9 trips"],
       answer: 1,
@@ -63,12 +66,13 @@ const subjects = [
         title: "Space is full of clues.",
         idea: "Scientists learn by testing one idea.",
         body: "Scientists ask a question, make a guess, and test it.",
-        callout: "Good scientists stay curious: notice, wonder, test, learn."
+        callout: "Astronauts test plants, water, and their own bodies in space."
       },
       {
         type: "apply",
         title: "What keeps you from floating away?",
         idea: "Gravity pulls things together.",
+        fact: "The Moon's gravity is about one sixth of Earth's.",
         body: "On Earth, you feel a pull to the ground. What force pulls you?",
         choices: ["Magnet force", "Gravity", "Sunlight"],
         answer: 1,
@@ -78,6 +82,7 @@ const subjects = [
         type: "review",
         title: "Quick check: test like a scientist.",
         idea: "A fair test changes one thing.",
+        fact: "A fair test changes one thing and keeps the rest the same.",
         body: "You want to know which soil helps a space plant grow best. What should you change?",
         choices: ["Change only the soil and keep the rest the same.", "Change the soil, water, light, and pot.", "Pick the soil that looks best."],
         answer: 0,
@@ -87,6 +92,7 @@ const subjects = [
     activity: {
       title: "Mission challenge: Moon experiment",
       idea: "Write down facts you can compare.",
+      fact: "Moon dirt is called regolith.",
       body: "A class wants to see how high a ball bounces on Earth and on the Moon. What should they write down?",
       choices: ["How high the ball bounces each time.", "Only their favorite ball.", "The color of the wall."],
       answer: 0,
@@ -110,12 +116,13 @@ const subjects = [
         title: "The best message is easy to follow.",
         idea: "Clear words help a crew act.",
         body: "Astronauts use clear words in lists, notes, and messages.",
-        callout: "In space, clear writing helps keep people safe—not just get a grade."
+        callout: "Astronauts use checklists before launches, spacewalks, and landings."
       },
       {
         type: "apply",
         title: "Make the message mission-ready.",
         idea: "Good notes give useful details.",
+        fact: "A clear place and time help a crew find a tool fast.",
         body: "Which note would help a teammate find a loose tool?",
         choices: ["The tool is loose.", "At 2:05, the silver wrench is by the left shelf.", "Look for it maybe."],
         answer: 1,
@@ -125,6 +132,7 @@ const subjects = [
         type: "review",
         title: "Quick check: why use a checklist?",
         idea: "A checklist keeps steps in order.",
+        fact: "Checklists help crews do hard jobs in the right order.",
         body: "Why is a checklist helpful?",
         choices: ["It makes jobs take longer.", "It helps a crew remember steps in order.", "It makes every choice for an astronaut."],
         answer: 1,
@@ -134,6 +142,7 @@ const subjects = [
     activity: {
       title: "Mission challenge: send a signal",
       idea: "A clear note tells a friend what to do.",
+      fact: "Messages from space can take time to arrive, so clear notes matter.",
       body: "Your rover has low power. Which note tells your friend what to do?",
       choices: ["Power low!", "At 3:00, drive the rover to the charger by the red flag.", "The rover is tired."],
       answer: 1,
@@ -157,12 +166,13 @@ const subjects = [
         title: "A picture can be data.",
         idea: "Color can show hidden data.",
         body: "Space tools collect light that our eyes cannot see.",
-        callout: "Good design looks nice and helps a team spot a clue."
+        callout: "Space pictures can use colors to show heat or hidden light."
       },
       {
         type: "apply",
         title: "Choose the useful picture.",
         idea: "A color key explains a picture.",
+        fact: "A color key can turn heat into colors we can see.",
         body: "A space tool sees hot and cold parts of a cloud. Which picture helps most?",
         choices: ["Use a key: cool colors mean cold and warm colors mean hot.", "Make every part gray.", "Use no labels or pattern."],
         answer: 0,
@@ -172,6 +182,7 @@ const subjects = [
         type: "review",
         title: "Quick check: design for a teammate.",
         idea: "Labels help people read a picture.",
+        fact: "Labels help scientists compare one picture with another.",
         body: "What makes a space map easy to use?",
         choices: ["Tiny words and lots of extra shapes.", "A clear title, labels, and an easy order.", "Hide the main part."],
         answer: 1,
@@ -181,6 +192,7 @@ const subjects = [
     activity: {
       title: "Mission challenge: invent a data key",
       idea: "A key tells what each color means.",
+      fact: "False-color pictures use colors to show data, not always true colors.",
       body: "You make a map with three colors. Which color key helps a scientist?",
       choices: ["Blue = cold, yellow = warm, red = hot.", "The colors mean anything you want.", "Use colors but do not say what they mean."],
       answer: 0,
@@ -204,12 +216,13 @@ const subjects = [
         title: "Every place has a position.",
         idea: "Maps show where things are.",
         body: "Maps use signs and numbers to show where things are.",
-        callout: "A map tells a story about a place: where it is, how far, and what is near."
+        callout: "Maps help rovers avoid rocks, steep ground, and deep holes."
       },
       {
         type: "apply",
         title: "Read the coordinate clue.",
         idea: "North and south are part of a place's position.",
+        fact: "Latitude tells north or south; longitude tells east or west.",
         body: "A rover is at 20° north and 40° east. What does the first number tell you?",
         choices: ["How far north or south it is.", "How far east or west it is.", "How many wheels it has."],
         answer: 0,
@@ -219,6 +232,7 @@ const subjects = [
         type: "review",
         title: "Quick check: choose a safe landing site.",
         idea: "A safe path needs more than distance.",
+        fact: "A map scale shows how far apart places are.",
         body: "What should a rover team check before picking a path?",
         choices: ["Only the shortest line.", "The ground, rocks, distance, and power.", "The path with the most signs."],
         answer: 1,
@@ -228,6 +242,7 @@ const subjects = [
     activity: {
       title: "Mission challenge: map the crater",
       idea: "Map tools help a friend follow a path.",
+      fact: "Space teams use maps and pictures to plan rover paths on Mars.",
       body: "You draw a rover map. What should you add so a friend can use it?",
       choices: ["A title, a north arrow, a key, and a scale.", "Only a big star.", "A maze with no labels."],
       answer: 0,
@@ -251,12 +266,13 @@ const subjects = [
         title: "Small instructions can do big work.",
         idea: "Computers follow steps.",
         body: "A computer follows a set of steps.",
-        callout: "A rover is like a teammate that needs clear steps."
+        callout: "Rovers use sensors and code to explore without a driver."
       },
       {
         type: "apply",
         title: "Program the rover turn.",
         idea: "A rover should sense before it moves.",
+        fact: "Robots need step-by-step instructions because no person is steering them.",
         body: "A rover sees a rock. Which order is safest?",
         choices: ["Move, then see the rock.", "Turn any way.", "See the rock, stop, turn, then move."],
         answer: 2,
@@ -266,6 +282,7 @@ const subjects = [
         type: "review",
         title: "Quick check: step by step.",
         idea: "An algorithm is a list of steps.",
+        fact: "Algorithms help spacecraft repeat a job in the same order.",
         body: "What do we call a list of steps that solves a problem?",
         choices: ["A shiny rocket part.", "An algorithm.", "A space snack."],
         answer: 1,
@@ -275,6 +292,7 @@ const subjects = [
     activity: {
       title: "Mission challenge: design a helper",
       idea: "A smart tool checks before it acts.",
+      fact: "A rover checks its power so it can save enough to go home.",
       body: "Your robot must pick up a rock. What should it do first?",
       choices: ["Check where it is and how much power it has.", "Throw away its map.", "Turn off its sensors and drive."],
       answer: 0,
@@ -432,8 +450,12 @@ function ideaMarkup(item) {
   return item.idea ? `<div class="idea-line"><span>ONE IDEA</span>${item.idea}</div>` : "";
 }
 
+function factMarkup(item) {
+  return item.fact ? `<div class="fact-line"><span>SPACE FACT</span><p>${item.fact}</p></div>` : "";
+}
+
 function renderLearn(item) {
-  stepContent.innerHTML = `<div class="step-content">${ideaMarkup(item)}<h2>${item.title}</h2><p class="step-lede">${item.body}</p><div class="concept-callout"><span class="concept-callout-icon" aria-hidden="true">Idea</span><p><strong>Space connection</strong>${item.callout}</p></div></div>`;
+  stepContent.innerHTML = `<div class="step-content">${ideaMarkup(item)}<h2>${item.title}</h2><p class="step-lede">${item.body}</p><div class="concept-callout"><span class="concept-callout-icon" aria-hidden="true">Fact</span><p><strong>Space fact</strong>${item.callout}</p></div></div>`;
   stepActions.innerHTML = `<button class="action-button" type="button" data-action="next">I’m ready &gt;</button>`;
 }
 
@@ -446,7 +468,7 @@ function renderQuestion(item, stepIndex) {
     const disabled = state.correct ? "disabled" : "";
     return `<button class="choice ${className}" type="button" data-choice="${index}" ${disabled}><span class="choice-letter">${String.fromCharCode(65 + index)}</span><span>${choice}</span></button>`;
   }).join("");
-  stepContent.innerHTML = `<div class="step-content">${ideaMarkup(item)}<p class="question-label">${promptLabel}</p><h2>${item.title}</h2><p class="step-lede">${item.body}</p><p class="question-text">Choose the best answer:</p><div class="choices" role="group" aria-label="Answer choices">${choices}</div></div>`;
+  stepContent.innerHTML = `<div class="step-content">${ideaMarkup(item)}<p class="question-label">${promptLabel}</p><h2>${item.title}</h2><p class="step-lede">${item.body}</p>${factMarkup(item)}<p class="question-text">Choose the best answer:</p><div class="choices" role="group" aria-label="Answer choices">${choices}</div></div>`;
   if (state.selected !== undefined) {
     if (state.correct) {
       feedback.className = "feedback success";
