@@ -15,8 +15,8 @@ const subjects = [
         type: "learn",
         title: "A rocket needs a route, not a guess.",
         idea: "Numbers help a rocket find a path.",
-        body: "Math helps a rocket find its path.",
-        callout: "Teams use math to plan launch paths, fuel, and speed."
+        body: "Math helps a rocket find its path. Teams use distance, time, speed, fuel, and angles to plan a launch and guide a space ship. A small change in the path can make a big difference.",
+        callout: "Astronauts need math to know where they are, where they are going, and how much fuel they need."
       },
       {
         type: "apply",
@@ -65,8 +65,8 @@ const subjects = [
         type: "learn",
         title: "Space is full of clues.",
         idea: "Scientists learn by testing one idea.",
-        body: "Scientists ask a question, make a guess, and test it.",
-        callout: "Astronauts test plants, water, and their own bodies in space."
+        body: "Science helps crews learn how space works. They ask questions, make guesses, and test ideas about gravity, plants, light, rocks, and the human body.",
+        callout: "Tests give astronauts facts they can use to make safe choices."
       },
       {
         type: "apply",
@@ -115,8 +115,8 @@ const subjects = [
         type: "learn",
         title: "The best message is easy to follow.",
         idea: "Clear words help a crew act.",
-        body: "Astronauts use clear words in lists, notes, and messages.",
-        callout: "Astronauts use checklists before launches, spacewalks, and landings."
+        body: "Astronauts write lists, notes, and messages every day. Clear words, useful details, and steps in the right order help another crew member understand what to do.",
+        callout: "A clear message can keep a crew safe when no one is nearby to explain it."
       },
       {
         type: "apply",
@@ -165,8 +165,8 @@ const subjects = [
         type: "learn",
         title: "A picture can be data.",
         idea: "Color can show hidden data.",
-        body: "Space tools collect light that our eyes cannot see.",
-        callout: "Space pictures can use colors to show heat or hidden light."
+        body: "Space tools can see kinds of light our eyes cannot. Designers use colors, shapes, and labels to turn that hidden light into pictures. These pictures can show heat, dust, or far-away stars.",
+        callout: "Good design helps scientists notice clues and share them with the team."
       },
       {
         type: "apply",
@@ -215,8 +215,8 @@ const subjects = [
         type: "learn",
         title: "Every place has a position.",
         idea: "Maps show where things are.",
-        body: "Maps use signs and numbers to show where things are.",
-        callout: "Maps help rovers avoid rocks, steep ground, and deep holes."
+        body: "Maps use signs, numbers, direction, and scale to show where places are. Space crews use maps and pictures to plan rover routes and avoid rocks, steep ground, and holes.",
+        callout: "Knowing where you are helps a crew choose a safe path and save power."
       },
       {
         type: "apply",
@@ -265,8 +265,8 @@ const subjects = [
         type: "learn",
         title: "Small instructions can do big work.",
         idea: "Computers follow steps.",
-        body: "A computer follows a set of steps.",
-        callout: "Rovers use sensors and code to explore without a driver."
+        body: "Computers follow a set of steps called an algorithm. Rovers use code and sensors to notice rocks, check power, and choose what to do, even when no one is driving them.",
+        callout: "Technology lets a small team explore places too far or too risky for people."
       },
       {
         type: "apply",
@@ -455,7 +455,7 @@ function factMarkup(item) {
 }
 
 function renderLearn(item) {
-  stepContent.innerHTML = `<div class="step-content">${ideaMarkup(item)}<h2>${item.title}</h2><p class="step-lede">${item.body}</p><div class="concept-callout"><span class="concept-callout-icon" aria-hidden="true">Fact</span><p><strong>Space fact</strong>${item.callout}</p></div></div>`;
+  stepContent.innerHTML = `<div class="step-content">${ideaMarkup(item)}<h2>${item.title}</h2><p class="step-lede">${item.body}</p><div class="concept-callout"><span class="concept-callout-icon" aria-hidden="true">Why</span><p><strong>Why it matters</strong>${item.callout}</p></div></div>`;
   stepActions.innerHTML = `<button class="action-button" type="button" data-action="next">I’m ready &gt;</button>`;
 }
 
