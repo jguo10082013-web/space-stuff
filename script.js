@@ -8,17 +8,21 @@ const subjects = [
     role: "Plan a safe path",
     description: "Use numbers to guide a space ship.",
     intro: "Math helps astronauts know where they are and where they need to go.",
+    badge: "Orbit Number Navigator",
+    points: 10,
     steps: [
       {
         type: "learn",
         title: "A rocket needs a route, not a guess.",
-        body: "The space team uses math to find speed, distance, fuel, and how a rocket should point. Even a tiny change can send it to a very different place.",
+        idea: "Numbers help a rocket find a path.",
+        body: "Math helps a rocket find its path.",
         callout: "Astronauts and engineers use numbers to plan each step."
       },
       {
         type: "apply",
         title: "Pick the best launch plan.",
-        body: "A space pod must fly 100 km to a station. Which plan gives the clearest facts?",
+        idea: "Distance and time can tell us speed.",
+        body: "A space pod must fly 100 km to a station. Which plan is easiest to check?",
         choices: ["Go far and fast.", "Fly 100 km in 20 minutes.", "Go soon and see what happens."],
         answer: 1,
         feedback: "A measured distance and time let the team calculate speed and check the plan."
@@ -26,6 +30,7 @@ const subjects = [
       {
         type: "review",
         title: "Quick check: speed in space.",
+        idea: "Speed tells how far something goes each minute.",
         body: "A rocket flies 120 km in 3 minutes. How fast does it go each minute?",
         choices: ["40 km each minute", "123 km each minute", "360 km each minute"],
         answer: 0,
@@ -34,6 +39,7 @@ const subjects = [
     ],
     activity: {
       title: "Mission challenge: fuel math",
+      idea: "Use division to plan a trip.",
       body: "Your rover has 12 power bars. One trip to a crater uses 3 bars. How many trips can it make?",
       choices: ["3 trips", "4 trips", "9 trips"],
       answer: 1,
@@ -49,16 +55,20 @@ const subjects = [
     role: "Learn how space works",
     description: "Ask questions, test ideas, and learn how space works.",
     intro: "Science helps astronauts learn what happens around them.",
+    badge: "Space Scientist",
+    points: 10,
     steps: [
       {
         type: "learn",
         title: "Space is full of clues.",
-        body: "Scientists look closely, ask a question, make a guess, and test it. This helps crews learn about gravity, heat, rocks, plants, and their bodies in space.",
+        idea: "Scientists learn by testing one idea.",
+        body: "Scientists ask a question, make a guess, and test it.",
         callout: "Good scientists stay curious: notice, wonder, test, learn."
       },
       {
         type: "apply",
         title: "What keeps you from floating away?",
+        idea: "Gravity pulls things together.",
         body: "On Earth, you feel a pull to the ground. What force pulls you?",
         choices: ["Magnet force", "Gravity", "Sunlight"],
         answer: 1,
@@ -67,6 +77,7 @@ const subjects = [
       {
         type: "review",
         title: "Quick check: test like a scientist.",
+        idea: "A fair test changes one thing.",
         body: "You want to know which soil helps a space plant grow best. What should you change?",
         choices: ["Change only the soil and keep the rest the same.", "Change the soil, water, light, and pot.", "Pick the soil that looks best."],
         answer: 0,
@@ -75,6 +86,7 @@ const subjects = [
     ],
     activity: {
       title: "Mission challenge: Moon experiment",
+      idea: "Write down facts you can compare.",
       body: "A class wants to see how high a ball bounces on Earth and on the Moon. What should they write down?",
       choices: ["How high the ball bounces each time.", "Only their favorite ball.", "The color of the wall."],
       answer: 0,
@@ -90,16 +102,20 @@ const subjects = [
     role: "Help the crew stay in touch",
     description: "Use clear words to share what you see and what to do.",
     intro: "Clear writing helps astronauts share important facts, even when they are far from home.",
+    badge: "Crew Communicator",
+    points: 10,
     steps: [
       {
         type: "learn",
         title: "The best message is easy to follow.",
-        body: "Astronauts write lists, notes, and messages to the space team. They use clear words and put steps in an order that helps someone act.",
+        idea: "Clear words help a crew act.",
+        body: "Astronauts use clear words in lists, notes, and messages.",
         callout: "In space, clear writing helps keep people safe—not just get a grade."
       },
       {
         type: "apply",
         title: "Make the message mission-ready.",
+        idea: "Good notes give useful details.",
         body: "Which note would help a teammate find a loose tool?",
         choices: ["The tool is loose.", "At 2:05, the silver wrench is by the left shelf.", "Look for it maybe."],
         answer: 1,
@@ -108,6 +124,7 @@ const subjects = [
       {
         type: "review",
         title: "Quick check: why use a checklist?",
+        idea: "A checklist keeps steps in order.",
         body: "Why is a checklist helpful?",
         choices: ["It makes jobs take longer.", "It helps a crew remember steps in order.", "It makes every choice for an astronaut."],
         answer: 1,
@@ -116,6 +133,7 @@ const subjects = [
     ],
     activity: {
       title: "Mission challenge: send a signal",
+      idea: "A clear note tells a friend what to do.",
       body: "Your rover has low power. Which note tells your friend what to do?",
       choices: ["Power low!", "At 3:00, drive the rover to the charger by the red flag.", "The rover is tired."],
       answer: 1,
@@ -131,16 +149,20 @@ const subjects = [
     role: "Show what space tools see",
     description: "Use color and shape to show what space tools see.",
     intro: "Art helps scientists spot patterns in space pictures that can be hard to see in a list of numbers.",
+    badge: "Space Image Maker",
+    points: 10,
     steps: [
       {
         type: "learn",
         title: "A picture can be data.",
-        body: "Space tools collect kinds of light our eyes cannot see. Artists and designers use color and shape to turn that hidden light into pictures people can study.",
+        idea: "Color can show hidden data.",
+        body: "Space tools collect light that our eyes cannot see.",
         callout: "Good design looks nice and helps a team spot a clue."
       },
       {
         type: "apply",
         title: "Choose the useful picture.",
+        idea: "A color key explains a picture.",
         body: "A space tool sees hot and cold parts of a cloud. Which picture helps most?",
         choices: ["Use a key: cool colors mean cold and warm colors mean hot.", "Make every part gray.", "Use no labels or pattern."],
         answer: 0,
@@ -149,6 +171,7 @@ const subjects = [
       {
         type: "review",
         title: "Quick check: design for a teammate.",
+        idea: "Labels help people read a picture.",
         body: "What makes a space map easy to use?",
         choices: ["Tiny words and lots of extra shapes.", "A clear title, labels, and an easy order.", "Hide the main part."],
         answer: 1,
@@ -157,6 +180,7 @@ const subjects = [
     ],
     activity: {
       title: "Mission challenge: invent a data key",
+      idea: "A key tells what each color means.",
       body: "You make a map with three colors. Which color key helps a scientist?",
       choices: ["Blue = cold, yellow = warm, red = hot.", "The colors mean anything you want.", "Use colors but do not say what they mean."],
       answer: 0,
@@ -172,16 +196,20 @@ const subjects = [
     role: "Know where you are",
     description: "Read maps to find places and plan trips.",
     intro: "Geography helps crews know where they are, which way to go, and what the ground is like.",
+    badge: "Galaxy Guide",
+    points: 10,
     steps: [
       {
         type: "learn",
         title: "Every place has a position.",
-        body: "Maps use signs, size, and number lines to show where things are. Space crews use maps to land safely and guide rovers over new ground.",
+        idea: "Maps show where things are.",
+        body: "Maps use signs and numbers to show where things are.",
         callout: "A map tells a story about a place: where it is, how far, and what is near."
       },
       {
         type: "apply",
         title: "Read the coordinate clue.",
+        idea: "North and south are part of a place's position.",
         body: "A rover is at 20° north and 40° east. What does the first number tell you?",
         choices: ["How far north or south it is.", "How far east or west it is.", "How many wheels it has."],
         answer: 0,
@@ -190,6 +218,7 @@ const subjects = [
       {
         type: "review",
         title: "Quick check: choose a safe landing site.",
+        idea: "A safe path needs more than distance.",
         body: "What should a rover team check before picking a path?",
         choices: ["Only the shortest line.", "The ground, rocks, distance, and power.", "The path with the most signs."],
         answer: 1,
@@ -198,6 +227,7 @@ const subjects = [
     ],
     activity: {
       title: "Mission challenge: map the crater",
+      idea: "Map tools help a friend follow a path.",
       body: "You draw a rover map. What should you add so a friend can use it?",
       choices: ["A title, a north arrow, a key, and a scale.", "Only a big star.", "A maze with no labels."],
       answer: 0,
@@ -213,16 +243,20 @@ const subjects = [
     role: "Build helpful tools",
     description: "Use code and smart machines to solve space problems.",
     intro: "Technology turns ideas into tools that can help astronauts or explore far-away places.",
+    badge: "Rover Builder",
+    points: 10,
     steps: [
       {
         type: "learn",
         title: "Small instructions can do big work.",
-        body: "A computer follows a set of steps. Engineers make tools and programs so space ships can sense, choose, and act.",
+        idea: "Computers follow steps.",
+        body: "A computer follows a set of steps.",
         callout: "A rover is like a teammate that needs clear steps."
       },
       {
         type: "apply",
         title: "Program the rover turn.",
+        idea: "A rover should sense before it moves.",
         body: "A rover sees a rock. Which order is safest?",
         choices: ["Move, then see the rock.", "Turn any way.", "See the rock, stop, turn, then move."],
         answer: 2,
@@ -231,6 +265,7 @@ const subjects = [
       {
         type: "review",
         title: "Quick check: step by step.",
+        idea: "An algorithm is a list of steps.",
         body: "What do we call a list of steps that solves a problem?",
         choices: ["A shiny rocket part.", "An algorithm.", "A space snack."],
         answer: 1,
@@ -239,6 +274,7 @@ const subjects = [
     ],
     activity: {
       title: "Mission challenge: design a helper",
+      idea: "A smart tool checks before it acts.",
       body: "Your robot must pick up a rock. What should it do first?",
       choices: ["Check where it is and how much power it has.", "Throw away its map.", "Turn off its sensors and drive."],
       answer: 0,
@@ -259,6 +295,7 @@ const stepActions = document.querySelector("#step-actions");
 const lessonCard = document.querySelector("#lesson-card");
 const overallProgress = document.querySelector("#overall-progress");
 const resetProgressButton = document.querySelector("#reset-progress");
+const allMissionsReward = document.querySelector("#all-missions-reward");
 
 let currentSubject = null;
 let currentStep = 0;
@@ -279,9 +316,14 @@ function writeCompleted(completed) {
 
 function isCompleted(id) { return readCompleted().includes(id); }
 
+function completedPoints(completed = readCompleted()) {
+  return subjects.reduce((total, subject) => total + (completed.includes(subject.id) ? subject.points : 0), 0);
+}
+
 function renderHome() {
   const completed = readCompleted();
-  overallProgress.textContent = `${completed.length} of ${subjects.length} missions`;
+  overallProgress.textContent = `${completed.length} of ${subjects.length} missions · ${completedPoints(completed)} points`;
+  allMissionsReward.hidden = completed.length !== subjects.length;
   subjectGrid.innerHTML = subjects.map((subject) => {
     const done = completed.includes(subject.id);
     return `
@@ -329,7 +371,8 @@ function renderLesson() {
   if (!currentSubject) return;
   const subject = currentSubject;
   const done = isCompleted(subject.id);
-  overallProgress.textContent = `${readCompleted().length} of ${subjects.length} missions`;
+  const completed = readCompleted();
+  overallProgress.textContent = `${completed.length} of ${subjects.length} missions · ${completedPoints(completed)} points`;
   document.documentElement.style.setProperty("--subject-color", subject.color);
   document.querySelector("#lesson-icon").textContent = subject.icon;
   document.querySelector("#lesson-kicker").textContent = `MISSION ${subject.number} · ${subject.title.toUpperCase()}`;
@@ -372,7 +415,8 @@ function renderStep(done) {
   feedback.textContent = "";
 
   if (isMissionDone) {
-    stepContent.innerHTML = `<div class="mission-complete"><div class="complete-star" aria-hidden="true">DONE</div><div><h2>Mission complete!</h2><p>${item.feedback}</p><button class="action-button" type="button" data-action="back-home">Choose another mission &gt;</button></div></div>`;
+    const allDone = readCompleted().length === subjects.length;
+    stepContent.innerHTML = `<div class="mission-complete"><div class="complete-star" aria-hidden="true">DONE</div><div><h2>Mission complete!</h2><p>${item.feedback}</p><div class="reward-unlock"><span class="reward-label">Badge earned</span><strong>${currentSubject.badge}</strong><span>+${currentSubject.points} points</span></div>${allDone ? '<p class="all-done-note">You unlocked the final Space Scholar reward.</p>' : ''}<button class="action-button" type="button" data-action="back-home">Choose another mission &gt;</button></div></div>`;
     stepActions.innerHTML = "";
     return;
   }
@@ -384,8 +428,12 @@ function renderStep(done) {
   }
 }
 
+function ideaMarkup(item) {
+  return item.idea ? `<div class="idea-line"><span>ONE IDEA</span>${item.idea}</div>` : "";
+}
+
 function renderLearn(item) {
-  stepContent.innerHTML = `<div class="step-content"><h2>${item.title}</h2><p class="step-lede">${item.body}</p><div class="concept-callout"><span class="concept-callout-icon" aria-hidden="true">✦</span><p><strong>Space connection</strong>${item.callout}</p></div></div>`;
+  stepContent.innerHTML = `<div class="step-content">${ideaMarkup(item)}<h2>${item.title}</h2><p class="step-lede">${item.body}</p><div class="concept-callout"><span class="concept-callout-icon" aria-hidden="true">Idea</span><p><strong>Space connection</strong>${item.callout}</p></div></div>`;
   stepActions.innerHTML = `<button class="action-button" type="button" data-action="next">I’m ready &gt;</button>`;
 }
 
@@ -398,7 +446,7 @@ function renderQuestion(item, stepIndex) {
     const disabled = state.correct ? "disabled" : "";
     return `<button class="choice ${className}" type="button" data-choice="${index}" ${disabled}><span class="choice-letter">${String.fromCharCode(65 + index)}</span><span>${choice}</span></button>`;
   }).join("");
-  stepContent.innerHTML = `<div class="step-content"><p class="question-label">${promptLabel}</p><h2>${item.title}</h2><p class="step-lede">${item.body}</p><p class="question-text">Choose the best answer:</p><div class="choices" role="group" aria-label="Answer choices">${choices}</div></div>`;
+  stepContent.innerHTML = `<div class="step-content">${ideaMarkup(item)}<p class="question-label">${promptLabel}</p><h2>${item.title}</h2><p class="step-lede">${item.body}</p><p class="question-text">Choose the best answer:</p><div class="choices" role="group" aria-label="Answer choices">${choices}</div></div>`;
   if (state.selected !== undefined) {
     if (state.correct) {
       feedback.className = "feedback success";
